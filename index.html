@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App</title>
+
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  </head>
+  <body>
+
+     <div class="memberLogin">
+        <div class="image">
+            <img src="code.jpg" alt="">
+        </div>
+        <div class="login">
+            <div class="footer">
+                <h2>Member Login</h2>
+            </div>
+            <form action="" name="loginCheck">
+                <input type="email" placeholder="Email" name="eMail" onblur="eMailCheck()">
+                <span></span>
+
+                <div class="icons">
+                    <i class="fa-solid fa-envelope"></i>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <input type="password" placeholder="******" name="password" onblur="passwordCheck()">
+                <span></span>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <div class="forgot">
+                <p>Forgot <a href="">Username / Password ?</a></p>
+            </div>
+
+            <div class="create">
+                <a href="">Create your account <i class="fa-solid fa-right-long"></i></a>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
